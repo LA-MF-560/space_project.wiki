@@ -8,4 +8,4 @@ Scenario 1: Starting with staying there 1sol, 30sols, 100sols or even for years.
 
 One can gradually refine the project.
 
-For today it's enough have a Good night! Arividerchi.  
+ 
