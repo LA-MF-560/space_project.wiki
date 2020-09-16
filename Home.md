@@ -1,6 +1,6 @@
 Welcome to the space_project wiki!
 
-Currently we're initializing the Mars Colonization Project. Hope some cybernauts will join the discussion.
+Currently we're initializing the Mars Colonization Project. Hope some cybernauts (SciFi) will join the discussion.
 
 Basic idea of the project 'Mars Colony' is to announce a competition for the best virtual Mars Colony Simulator (vMCS). I.e. contributors develop, discuss…possible scenarios (MarsDAYs - sols).
 
