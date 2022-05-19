@@ -12,6 +12,6 @@ Or maybe it's just dreaming SciFi, some kind of SciFI-Guys.
 
 
 Another things is as I was in Poland summer 2021 bought a good magazine about Kosmos.
-I.e. strategic players in the energy sector like Royal Dutch Shell or TotalEnergies could start explore planets like Uran for a high energy source (Uran).
+I.e. strategic players in the energy sector like Royal_Dutch_Shell or TotalEnergies could start explore planets like Uran for a high energy source (Uran).
 
  
