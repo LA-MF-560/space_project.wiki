@@ -14,4 +14,7 @@ Or maybe it's just dreaming SciFi, some kind of SciFI-Guys.
 Another things is as I was in Poland summer 2021 bought a good magazine about Kosmos.
 I.e. strategic players in the energy sector like Royal_Dutch_Shell or TotalEnergies could start explore planets like Uran for a high energy source (like Uran). I lost the magazine.
 
+
+And at the end of my life in 2071 I want to be packed in a silo. Send to Mars one day and waked up in 2421. As 'Altern ist auch eine Krankheit (Havard)'.
+
  
